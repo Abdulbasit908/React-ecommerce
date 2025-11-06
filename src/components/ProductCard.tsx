@@ -1,4 +1,3 @@
-import React from 'react';
 import { Star, Heart, ShoppingCart } from 'lucide-react';
 import { Product } from '../types';
 

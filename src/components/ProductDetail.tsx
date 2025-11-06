@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { X, Star, Heart, ShoppingCart, Plus, Minus } from 'lucide-react';
 import { Product } from '../types';
 

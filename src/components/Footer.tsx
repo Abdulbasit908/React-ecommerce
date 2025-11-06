@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { ShoppingBag, Facebook, Twitter, Instagram, Mail, Phone, MapPin } from 'lucide-react';
 
 export default function Footer() {

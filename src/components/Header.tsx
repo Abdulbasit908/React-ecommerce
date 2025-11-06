@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Search, ShoppingBag, User, Heart, Menu } from 'lucide-react';
 import { getCartItemCount } from '../utils/cartUtils';
 import { CartItem } from '../types';

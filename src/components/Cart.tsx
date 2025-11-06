@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { X, Plus, Minus, Trash2 } from 'lucide-react';
 import { CartItem } from '../types';
 import { getCartTotal, updateQuantity, removeFromCart } from '../utils/cartUtils';
